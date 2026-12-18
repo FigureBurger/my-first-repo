@@ -39,7 +39,7 @@ class VCMSPrototypeApp:
     # ---------------------------------------------------------
     # MODULE 1: Pet and Owner Registration
     # ---------------------------------------------------------
-    def build_registration_tab(self):
+    def registration_tab(self):
         container = ttk.Frame(self.tab_registration, padding=15)
         container.pack(fill="both", expand=True)
 
@@ -100,7 +100,7 @@ class VCMSPrototypeApp:
     # ---------------------------------------------------------
     # MODULE 2: Appointment Scheduling and Emergency Management
     # ---------------------------------------------------------
-    def build_appointments_tab(self):
+    def appointments_tab(self):
         container = ttk.Frame(self.tab_appointments, padding=15)
         container.pack(fill="both", expand=True)
 
@@ -161,7 +161,7 @@ class VCMSPrototypeApp:
     # ---------------------------------------------------------
     # MODULE 3: Billing and Payment Management
     # ---------------------------------------------------------
-    def build_billing_tab(self):
+    def billing_tab(self):
         container = ttk.Frame(self.tab_billing, padding=15)
         container.pack(fill="both", expand=True)
 
