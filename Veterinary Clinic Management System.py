@@ -5,7 +5,7 @@ from tkinter import ttk
 class VCMSPrototypeApp:
     def __init__(self, root):
         self.root = root
-        self.root.title("PawVet Veterinary Centre - VCMS Prototype")
+        self.root.title("VCMS Prototype")
         self.root.geometry("820x560")
         self.root.configure(bg="#F4F6F9")
 
@@ -14,7 +14,7 @@ class VCMSPrototypeApp:
         header.pack(fill="x")
         tk.Label(
             header,
-            text="PawVet Veterinary Centre — Veterinary Clinic Management System (VCMS)",
+            text="Veterinary Clinic Management System (VCMS)",
             fg="white",
             bg="#1E3A5F",
             font=("Segoe UI", 13, "bold"),
