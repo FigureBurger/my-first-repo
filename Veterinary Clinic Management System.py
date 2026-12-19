@@ -2,7 +2,7 @@ import tkinter as tk
 from tkinter import ttk
 
 
-class VCMSPrototypeApp:
+class VCMSPrototype:
     def __init__(self, root):
         self.root = root
         self.root.title("VCMS Prototype")
